@@ -22,8 +22,7 @@ Usage:
 
 Environment:
     ANTHROPIC_API_KEY must be set in the environment (the Anthropic SDK
-    picks this up automatically). Never hardcode API keys in source.
-"""
+    picks this up automatically). Never hardcode API keys in source for security reasons 
 
 from __future__ import annotations
 
